@@ -35,9 +35,9 @@
 <g id="soundMarks" opacity="0"><path d="M245 180q-16-9 0-20m42 20q16-9 0-20M245 208q-20-9 0-20m42 20q20-9 0-20" stroke="#efc178" fill="none" stroke-width="3" stroke-linecap="round"/></g>
 </svg>
 </section>
-<section class="term-side"><div class="term-value" aria-live="polite"><span id="termBig">Weapon</span><small id="termSub">ARCHIVED STYLE · 01 OCT 2026</small></div>
+<section class="term-side"><div class="term-value" aria-live="polite"><span id="termBig">Weapon</span><small id="termSub">CANTOR STYLE FIELD · OCT 1, 2026</small></div>
 <div class="term-controls" role="group" aria-label="Object interpretations"><button class="pill" data-lens="archive" aria-pressed="true">Catalog</button><button class="pill" data-lens="use" aria-pressed="false">Function</button><button class="pill" data-lens="language" aria-pressed="false">Words</button></div>
 </section></div></main><script>
-const states={archive:['Weapon','ARCHIVED STYLE · 01 OCT 2026',false],use:['Musical bow','HORSEHAIR × ONE STRING',true],language:['Degen · Chira','AMHARIC · TIGRINYA',false]};
+const states={archive:['Weapon','CANTOR STYLE FIELD · OCT 1, 2026',false],use:['Musical bow','HORSEHAIR × ONE STRING',true],language:['Degen · Chira','AMHARIC · TIGRINYA',false]};
 const all=[...document.querySelectorAll('[data-lens]')];function paint(k){let [term,sub,sound]=states[k];document.getElementById('termBig').textContent=term;document.getElementById('termSub').textContent=sub;document.getElementById('soundMarks').setAttribute('opacity',sound?'1':'0');document.getElementById('theBow').setAttribute('transform',sound?'translate(0 18)':'translate(0 0)');all.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lens===k)))}all.forEach(b=>b.addEventListener('click',()=>paint(b.dataset.lens)));paint('archive');
 </script></body></html>
