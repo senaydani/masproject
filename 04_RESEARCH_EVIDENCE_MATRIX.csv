@@ -1,0 +1,24 @@
+﻿source_id,title,unique_contribution,chapters,evidence_status,critical_limit
+S01,Cantor object a,"Object description, visible string/bridge, provenance",Ch1;Ch2;Ch8;Ch9,Direct supplied PDF,"Do not invent maker, exact locality, conservation diagnosis"
+S02,Cantor bow b,"Physical bow, shared collection history, vague label",Ch1;Ch9,Direct supplied PDF,"Visible record says Bow, not weapon"
+S03,Teffera 2016,"Material construction, play, Təgray contexts, dance, mourning, sacred tradition",Ch2;Ch3;Ch5;Ch8,Direct supplied PDF,Scope field sites rather than all communities
+S04,Teffera future,"Urban vs rural viability, changing venues, keyboards, youth transmission",Ch8;Ch9,Direct supplied PDF,Not a statistical claim of extinction
+S05,Kawase 2005,"Enzata identity, genealogy and in-group argot, public settings",Ch4;Ch5,Direct supplied PDF,Gondar area only; respect restricted knowledge
+S06,Kawase 2016,"Audience exchange, gendered performance, wax/gold, political song, named voices",Ch4;Ch5;Ch6;Ch7,Direct supplied Japanese + translation,Label translated evidence accurately
+S07,Kimberlin recordings,"1972 field tapes, performer biographies, modes, Timbre, playing styles",Ch2;Ch3;Ch8,Direct supplied UNESCO notes + official album,"Differentiate recording/release dates, names"
+S08,Courlander Folkways,"1943 Gura sessions, 1951 release, archival naming contradiction, migrant sounds",Ch3;Ch8;Ch9,Official 1951 liner PDF + album,Original labels use masonquo six-string lyre
+S10,Ambelu,"Indigenous public communication, azmari as public voices",Ch7,Direct supplied PDF,Journalist analogy not institutionally identical
+S11,Shelemay book review,Sentinel musicians and diaspora as background,Ch8 optional,Direct supplied review,Review not full book
+S12,Mirach 2025,"Asmara theater, radio, chira-wata and modern forms",Ch3;Ch8,Direct supplied PDF,Paper primarily about literature
+S13,Stephens et al 2010,Speaker/listener coupling as optional analogy,Optional source note,Direct supplied PDF,Not performance neuroscience
+S14,Kidane Shimendi 2026,"Eritrean wat’a performance, guayla, women, cultural education",Ch3;Ch5;Ch8;Ch9,Official newspaper article,"Contemporary journalism, no extinction metric"
+S15,Music in Africa Eritrea,Broad musical plurality and Tigrinya chira-watta,Ch3,Public article,Region-specific not universal
+S16,Fishatsion Tigrai,"Critique of instrument classifications, chira-wata name in Tigrai",Ch2;Ch3,Direct supplied PDF,Not an Eritrea field study
+S18,Kimberlin & Kimberlin 1984,Morphological comparison of bowed fiddle,Ch2 research lead,Bibliographic lead only,Inspect complete source before direct quote
+S19,Kebede 1971/75/82,Historical role of professional poet-musician,Ch4 research lead,Bibliographic lead only,Avoid asserted ancient origin
+S20,Kimberlin 1976 / others,"Qəñət, ornamentation, named tuning modes",Ch2 research lead,Bibliographic lead only + Kawase corroboration,Do not invent exact intervals / player-specific tuning
+S21,Crawley 2020,Fasil chooses running shoes over mesinko profession,Ch8;Ch9,Direct user-uploaded chapter,"Individual testimony, not population data"
+S22,ICOM conservation,Balancing playability with protection of historical material,Ch8;Ch9,Official institutional guidance,Community-led replica as proposal
+S23,The Met object,Comparative museum example,Ch2 optional,Official accession lead,Needs verified record image rights
+S24,ArcGIS documentation,"Native sidecars, map tours, swipe, inline audio",Builder guide,Official instructions,Import beta DOCX creates a draft; not HTML to existing story
+S25,Further user bibliography,"Powne; Ismail; Wedekind; Malm; IES, others",Bibliography appendix,Unreviewed leads,Do not imply unique sourced finding without full text
