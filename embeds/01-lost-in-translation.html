@@ -25,6 +25,7 @@
 .term-art:has(#soundMarks[opacity="1"]) #singleString{animation:quiver .14s infinite alternate}.term-art #theBow{transition:transform .45s ease}
 @keyframes quiver{from{transform:translateX(-1px)}to{transform:translateX(2px)}}
 @media(max-width:690px){.term-layout{grid-template-columns:1fr;grid-template-rows:53% 47%;gap:8px}.term-side{padding:5px;gap:9px}.term-value{gap:5px}.term-value span{font-size:clamp(30px,8vw,46px)}.term-number{top:10px;left:12px}}
+.term-value span.is-language{font-size:clamp(22px,2.8vw,39px);line-height:1.32;letter-spacing:-.035em}.term-value span.is-language + small{line-height:1.5}@media(max-width:690px){.term-value span.is-language{font-size:clamp(23px,6vw,32px)}}
 </style></head><body><main class="frame white"><div class="term-layout">
 <section class="term-art" aria-label="Illustration of a bowed instrument string and bow">
 <div class="term-number">2012.226.b</div>
@@ -38,6 +39,6 @@
 <section class="term-side"><div class="term-value" aria-live="polite"><span id="termBig">Weapon</span><small id="termSub">CANTOR STYLE FIELD · OCT 1, 2026</small></div>
 <div class="term-controls" role="group" aria-label="Object interpretations"><button class="pill" data-lens="archive" aria-pressed="true">Catalog</button><button class="pill" data-lens="use" aria-pressed="false">Function</button><button class="pill" data-lens="language" aria-pressed="false">Words</button></div>
 </section></div></main><script>
-const states={archive:['Weapon','CANTOR STYLE FIELD · OCT 1, 2026',false],use:['Musical bow','HORSEHAIR × ONE STRING',true],language:['Degen · Chira','AMHARIC · TIGRINYA',false]};
-const all=[...document.querySelectorAll('[data-lens]')];function paint(k){let [term,sub,sound]=states[k];document.getElementById('termBig').textContent=term;document.getElementById('termSub').textContent=sub;document.getElementById('soundMarks').setAttribute('opacity',sound?'1':'0');document.getElementById('theBow').setAttribute('transform',sound?'translate(0 18)':'translate(0 0)');all.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lens===k)))}all.forEach(b=>b.addEventListener('click',()=>paint(b.dataset.lens)));paint('archive');
+const states={archive:['Weapon','CANTOR STYLE FIELD · OCT 1, 2026',false],use:['Musical bow','HORSEHAIR × ONE STRING',true],language:['ደጋን (degan) / ጭራ (chira)','AMHARIC · BOW / TIGRINYA · HORSEHAIR',false]};
+const all=[...document.querySelectorAll('[data-lens]')];function paint(k){let [term,sub,sound]=states[k];document.getElementById('termBig').textContent=term;document.getElementById('termBig').classList.toggle('is-language',k==='language');document.getElementById('termSub').textContent=sub;document.getElementById('soundMarks').setAttribute('opacity',sound?'1':'0');document.getElementById('theBow').setAttribute('transform',sound?'translate(0 18)':'translate(0 0)');all.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lens===k)))}all.forEach(b=>b.addEventListener('click',()=>paint(b.dataset.lens)));paint('archive');
 </script></body></html>
