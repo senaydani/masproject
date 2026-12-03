@@ -1,9 +1,10 @@
-number,filename,interaction,suggested_height_px
-01,embeds/01-lost-in-translation.html,Classification,580
-03,embeds/03-art-of-bowing.html,Motion,580
-04,embeds/04-regional-bowing.html,Comparison,580
-05,embeds/05-qenet-explorer.html,Sound,580
-06,embeds/06-gura-valley-listening.html,Listening,580
-07,embeds/07-performance-ecosystem.html,Relationships,580
-08,embeds/08-wax-and-gold.html,Poetry,580
-09,embeds/09-preservation-ecosystem.html,Choices,580
+number,slug,file,notes
+01,lost-in-translation,embeds/01-lost-in-translation.html,Current version
+02,anatomy,embeds/02-anatomy-sound.html,Simplified anatomy redesign
+03,art-of-bowing,embeds/03-art-of-bowing.html,Current version
+04,regional-bowing,embeds/04-regional-bowing.html,Tigrinya removed
+05,qenet-explorer,embeds/05-qenet-explorer.html,Current version
+06,three-recordings,embeds/06-gura-valley-listening.html,Current version
+07,performance-ecosystem,embeds/07-performance-ecosystem.html,Current version
+08,wax-and-gold,embeds/08-wax-and-gold.html,Current version
+09,preservation-ecosystem,embeds/09-preservation-ecosystem.html,Arrows removed

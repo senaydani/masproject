@@ -11,3 +11,6 @@ Recording links open official Smithsonian Folkways track pages. Track audio is n
 Embed filenames match the previous review collection. Each embed is standalone: its CSS, SVG and JavaScript are contained in one HTML file.
 
 Editorial pass: visible exhibit text is kept to labels, controls, and explanations that are essential for the interaction (performer/audience roles, wax-and-gold meaning, and preservation trade-offs). There are no repeated photos, source popups, or HTML footers.
+
+
+Anatomy: `02-anatomy-sound.html` uses `assets/diagram-assembled.jpg` and `assets/diagram-disassembled.jpg`; no floating dots. For your existing StoryMap URL, upload the same design as `embeds/02-anatomy-explorer.html` together with both assets. All links remain intact.
